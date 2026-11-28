@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-11-28",
+  "checkedOn": "2026-11-29",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -241,6 +241,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT",
       "status": "행사 공지",
       "foundOn": "2026-11-26",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "hallym-393131-park",
+      "speaker": "박혜진",
+      "role": "한양대학교 법학전문대학원 교수",
+      "title": "사법부의 AI 활용과 신뢰성",
+      "date": "2026-12-02",
+      "time": "11:00~13:00",
+      "place": "한림대학교 국제관 2층 14219호",
+      "host": "한림대학교",
+      "source": "https://admission.hallym.ac.kr/bbs/police/263/393131/artclView.do",
+      "category": "AI·IT, 법률",
+      "status": "행사 공지",
+      "foundOn": "2026-11-29",
       "matchRole": "",
       "newSpeaker": true
     }
