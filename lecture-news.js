@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-11-29",
+  "checkedOn": "2026-11-30",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -257,6 +257,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 법률",
       "status": "행사 공지",
       "foundOn": "2026-11-29",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "kpi-20261210-hr-ai-kim",
+      "speaker": "김덕중",
+      "role": "퍼브 AI 연구소장·HRx Lab 대표",
+      "title": "AI 임팩트 기반 HR 바이브코딩 과정",
+      "date": "2026-12-10",
+      "time": "09:30~17:30",
+      "place": "YBM the Biz 강남교육연수센터",
+      "host": "한국인사관리협회",
+      "source": "https://kr.linkedin.com/posts/minjungkimcoco_hrx-lab%EC%97%90%EC%84%9C-%EC%A4%80%EB%B9%84%ED%95%9C-hr-%EC%8B%A4%EB%AC%B4%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%B0%A8%EB%B3%84%ED%99%94-%EA%B5%90%EC%9C%A1-%EB%82%B4-%EC%97%85%EB%AC%B4%EC%97%90%EC%84%9C-activity-7530904156686123008-LjRw",
+      "category": "AI·IT, 인사·노무",
+      "status": "행사 공지",
+      "foundOn": "2026-11-30",
       "matchRole": "",
       "newSpeaker": true
     }
