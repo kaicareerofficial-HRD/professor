@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-01",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -273,6 +273,38 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 인사·노무",
       "status": "행사 공지",
       "foundOn": "2026-11-30",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "anseong-7706-shin",
+      "speaker": "신동흔",
+      "role": "건국대학교 국어국문학과 교수·작가",
+      "title": "신화, 치유, 인간",
+      "date": "2026-12-05",
+      "time": "10:30~12:00",
+      "place": "안성시 진사도서관 2층 문화강좌2실",
+      "host": "안성시 진사도서관",
+      "source": "https://www.anseong.go.kr/library/activity/program/view.do?idx=7706&mId=0202020000",
+      "category": "인문학",
+      "status": "행사 공지",
+      "foundOn": "2026-12-01",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "anseong-7707-kim",
+      "speaker": "김정래",
+      "role": "예술 전문 큐레이터·래아트 대표",
+      "title": "명화로 다시 보는 오디세이",
+      "date": "2026-12-09",
+      "time": "19:30~21:00",
+      "place": "안성시 진사도서관 2층 문화강좌2실",
+      "host": "안성시 진사도서관",
+      "source": "https://www.anseong.go.kr/portal/activity/program/view.do?idx=7707&mId=0705020000",
+      "category": "인문학, 예술/문화",
+      "status": "행사 공지",
+      "foundOn": "2026-12-01",
       "matchRole": "",
       "newSpeaker": true
     }
