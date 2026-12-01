@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-01",
+  "checkedOn": "2026-12-02",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -305,6 +305,22 @@ window.LECTURE_NEWS = {
       "category": "인문학, 예술/문화",
       "status": "행사 공지",
       "foundOn": "2026-12-01",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "hanyang-125201-shin",
+      "speaker": "신기영",
+      "role": "디자이노블 공동대표·한양대학교 기술경영전문대학원 겸임교수",
+      "title": "ChatGPT를 넘어 Business AI로(사례로 보는 AI 비즈니스의 기회와 현실)",
+      "date": "2026-12-02",
+      "time": "18:00~20:00",
+      "place": "한양대학교(서울) HIT 1층 양민용 커리어 라운지",
+      "host": "한양대학교 창업지원단",
+      "source": "https://www.hanyang.ac.kr/notice_all?_kr_ac_hanyang_noticeBoard_web_portlet_NoticeBoardPortlet_action=view_message&_kr_ac_hanyang_noticeBoard_web_portlet_NoticeBoardPortlet_entryId=125201&p_p_id=kr_ac_hanyang_noticeBoard_web_portlet_NoticeBoardPortlet&p_p_lifecycle=0&redirect=%2Fweb%2Fwww%2Fhome%3F_20_folderId%3D13984616%26_20_struts_action%3D%252Fdocument_library%252Fview%26login_post_proc%3Dtrue%26p_p_id%3D20%26p_p_lifecycle%3D0%26p_p_mode%3Dview%26p_p_state%3Dnormal",
+      "category": "AI·IT, 경영",
+      "status": "행사 공지",
+      "foundOn": "2026-12-02",
       "matchRole": "",
       "newSpeaker": true
     }
