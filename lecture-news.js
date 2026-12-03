@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-04",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -321,6 +321,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 경영",
       "status": "행사 공지",
       "foundOn": "2026-12-02",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "insadream-4069-20261217-choi",
+      "speaker": "최정욱",
+      "role": "노무사",
+      "title": "직무분석 및 직무평가와 결과의 활용",
+      "date": "2026-12-17",
+      "time": "10:00~17:00",
+      "place": "",
+      "host": "HR에듀센터",
+      "source": "https://www.insadream.com/curriculum/view.html?cate1=451&cate2=454&no=4069&page=4&pid=164",
+      "category": "인사·노무",
+      "status": "행사 공지",
+      "foundOn": "2026-12-04",
       "matchRole": "",
       "newSpeaker": true
     }
