@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-04",
+  "checkedOn": "2026-12-05",
   "items": [
     {
       "id": "ddj-20261125-ai",
