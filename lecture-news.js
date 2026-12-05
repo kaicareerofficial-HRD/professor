@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -337,6 +337,22 @@ window.LECTURE_NEWS = {
       "category": "인사·노무",
       "status": "행사 공지",
       "foundOn": "2026-12-04",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "insadream-4106-20261222-kim",
+      "speaker": "김휘",
+      "role": "HRDIST 대표",
+      "title": "AI를 활용한 성과관리 리더십",
+      "date": "2026-12-22",
+      "time": "10:00~18:00",
+      "place": "",
+      "host": "HR에듀센터",
+      "source": "https://www.insadream.com/curriculum/view.html?cate1=451&cate2=&no=4106&page=1&pid=164&skey=HRD&smode=title",
+      "category": "리더십, 인사·노무, AI·IT",
+      "status": "행사 공지",
+      "foundOn": "2026-12-06",
       "matchRole": "",
       "newSpeaker": true
     }
