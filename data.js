@@ -1553,7 +1553,9 @@ window.SPEAKERS = [
       "내가 원하는 나 되는 법",
       "색다르게 세상보기",
       "감정의 근육을 키워라",
-      "열정, 권태, 그리고 성숙"
+      "열정, 권태, 그리고 성숙",
+      "직장과 가정의 의사소통",
+      "리더십과 서비스 마인드"
     ],
     "career": [
       "現 김창옥아카데미 대표",
@@ -1589,7 +1591,9 @@ window.SPEAKERS = [
       "호감의 법칙 1",
       "목소리가 인생을 바꾼다"
     ],
-    "sources": []
+    "sources": [
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=6"
+    ]
   },
   {
     "id": "pnf-129",
@@ -2724,7 +2728,9 @@ window.SPEAKERS = [
       "영화 속 그때 그 사람-일제 강점기",
       "인문가치를 공유하다",
       "우리가 주목해야 할 역사의 4장면",
-      "한국사"
+      "한국사",
+      "역사 속 인물과 선택",
+      "삼국지에서 배우는 리더십"
     ],
     "career": [
       "現 별별한국사 연구소장, 역사 커뮤니케이터",
@@ -2753,7 +2759,8 @@ window.SPEAKERS = [
       {
         "label": "추가 공개 프로필 ↗",
         "url": "https://www.lecturernews.com/news/articleView.html?idxno=157579"
-      }
+      },
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=416"
     ],
     "books": [
       "큰별쌤 최태성의 별별한국사 기출 500제 한국사능력검정시험 기본(4,5,6급)",
@@ -2765,7 +2772,9 @@ window.SPEAKERS = [
       "최소한의 삼국지",
       "지금 근현대사<어린이를 위한 역사의 쓸모> 광복 80주년 특별판",
       "다시, 역사의 쓸모",
-      "역사의 쓸모"
+      "역사의 쓸모",
+      "지금 세계사1",
+      "최태성의 한능검 한국사 세트"
     ]
   },
   {
@@ -3768,7 +3777,9 @@ window.SPEAKERS = [
       "2022 디지털 신대륙에 상륙하라, 메타버스 시대 바꿔야할 3가지",
       "아홉개의 포노 사피엔스 코드를 읽어라",
       "코로나 사피엔스, 문명의 대전환",
-      "포노 사피엔스, 스마트폰이 낳은 신인류"
+      "포노 사피엔스, 스마트폰이 낳은 신인류",
+      "AI 시대의 적응 전략",
+      "디지털 전환과 교육의 변화"
     ],
     "career": [
       "現 성균관대학교 서비스융합디자인학과 교수",
@@ -3844,9 +3855,12 @@ window.SPEAKERS = [
       "코로나 사피엔스",
       "포노 사피엔스",
       "엔짱",
-      "AUTODESK INVENTOR BASIC COURSE"
+      "AUTODESK INVENTOR BASIC COURSE",
+      "머니트렌드2026"
     ],
-    "sources": []
+    "sources": [
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=273"
+    ]
   },
   {
     "id": "pnf-1513",
@@ -3860,7 +3874,9 @@ window.SPEAKERS = [
       "우리가 인생이라 부르는 것들 - 배움과 성장의 길",
       "글쓰기와 함께하는 삶",
       "그대 등 뒤의 사랑",
-      "별이 빛나는 밤에"
+      "별이 빛나는 밤에",
+      "시를 통해 돌아보는 삶",
+      "문학과 회복"
     ],
     "career": [
       "現 한양대학교 사범대학 국어교육학과 명예교수",
@@ -3891,9 +3907,13 @@ window.SPEAKERS = [
       "시를 잊은 그대에게",
       "문학교육개론 1",
       "현대시의 이념과 논리",
-      "문학교육의 현상과 인식"
+      "문학교육의 현상과 인식",
+      "소월과 이상, 근대시의 두 얼굴",
+      "고등 문학 자습서 2026"
     ],
-    "sources": []
+    "sources": [
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=242"
+    ]
   },
   {
     "id": "pnf-1477",
@@ -6842,7 +6862,9 @@ window.SPEAKERS = [
       "[마케팅] 디지털 마케팅을 통한 문제해결",
       "일상과 관점: 생산성을 높이는 방법",
       "[AI Tech] 우리의 문제를 해결하는 AI 활용법",
-      "[기업 조직 일반] 성과를 만드는 조직과 개인의 루틴"
+      "[기업 조직 일반] 성과를 만드는 조직과 개인의 루틴",
+      "성장 전략과 변화 대응",
+      "마케팅과 리더의 역할"
     ],
     "career": [
       "現 언바운드랩데브 투자총괄 대표",
@@ -6859,7 +6881,9 @@ window.SPEAKERS = [
       "언리시",
       "언바운드 UNBOUND"
     ],
-    "sources": []
+    "sources": [
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=133"
+    ]
   },
   {
     "id": "pnf-2118",
@@ -7982,7 +8006,9 @@ window.SPEAKERS = [
       "ESG경영과 데이터보호, 프라이버시",
       "WEB 3.0 과 NFT, 시대의 흐름인가 한순간의 유행인가?",
       "NFT, 신세계인가? 신기루인가?",
-      "블록체인, 신세계인가? 신기루인가?"
+      "블록체인, 신세계인가? 신기루인가?",
+      "블록체인의 가능성과 한계",
+      "블록체인 활용 전략"
     ],
     "career": [
       "現 고려대학교 정보보호대학원 교수",
@@ -8014,7 +8040,9 @@ window.SPEAKERS = [
       "세븐 테크",
       "부의 대전환, 코인전쟁"
     ],
-    "sources": []
+    "sources": [
+      "https://www.hooh.kr/sub/teacher/view.asp?m_idx=521"
+    ]
   },
   {
     "id": "pnf-2070",
@@ -10568,5 +10596,756 @@ window.SPEAKERS = [
     "year": "",
     "events": [],
     "reviews": []
+  },
+  {
+    "id": "hooh-27",
+    "name": "한명수",
+    "role": "우아한형제들 CCO",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=27",
+    "topics": [
+      "유연한 리더십",
+      "창의적으로 일하는 방식"
+    ],
+    "career": [
+      "우아한형제들 CCO",
+      "SK플래닛 상무"
+    ],
+    "books": [
+      "말랑말랑 생각법"
+    ],
+    "category": "리더십, 조직문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-46",
+    "name": "김진택",
+    "role": "포스텍 IT융합공학과 교수",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=46",
+    "topics": [
+      "디지털 전환과 ICT 융합 창업",
+      "AI와 지속가능한 디자인"
+    ],
+    "career": [
+      "포스텍 IT융합공학과 교수",
+      "포스텍 혁신인재 4.0 사업 부단장"
+    ],
+    "books": [
+      "테크네 상상력",
+      "가치를 디자인하라"
+    ],
+    "category": "AI·IT, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-58",
+    "name": "허진모",
+    "role": "작가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=58",
+    "topics": [
+      "중국사에서 배우는 리더의 자질",
+      "전쟁사와 문명사"
+    ],
+    "career": [
+      "팟캐스트 휴식을 위한 지식-전쟁사 문명사 세계사 진행",
+      "tbs 뉴스공장 PD"
+    ],
+    "books": [
+      "공공역사를 실천 중입니다",
+      "고사성어로 읽는 정사 삼국지"
+    ],
+    "category": "인문학, 리더십",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-52",
+    "name": "최명화",
+    "role": "㈜블러썸미 대표, 서강대학교 교수",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=52",
+    "topics": [
+      "일하는 방식과 개인의 정체성",
+      "성과를 효과적으로 전달하는 법"
+    ],
+    "career": [
+      "블러썸미 대표이사",
+      "서강대학교 기술경영전문대학원 초빙교수"
+    ],
+    "books": [
+      "나답게 일한다는 것",
+      "지금 팔리는 것들의 비밀"
+    ],
+    "category": "리더십, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-85",
+    "name": "정우열",
+    "role": "정신건강의학과 전문의",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=85",
+    "topics": [
+      "부모와 자녀의 균형 있는 관계",
+      "양육에서의 부모 역할"
+    ],
+    "career": [
+      "생각과느낌의원 원장",
+      "대한소아청소년정신의학회 회원"
+    ],
+    "books": [
+      "기댈 수 있는 아이는 흔들리지 않는다",
+      "정신과 의사 정우열의 감정수업"
+    ],
+    "category": "건강, 교육",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-92",
+    "name": "남민",
+    "role": "여행작가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=92",
+    "topics": [
+      "논어와 공자",
+      "역사 사례로 보는 혁신과 소통"
+    ],
+    "career": [
+      "현)서울시 관광정보 자문위원 | 서울관광재단 다누림 관광 자문위원",
+      "전)헤럴드경제신문 온라인뉴스 부장 역임"
+    ],
+    "books": [
+      "꼭 한번은 가봐야 할 사찰",
+      "방구석 인문학 여행"
+    ],
+    "category": "인문학, 리더십",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-134",
+    "name": "류시형",
+    "role": "여행작가, 요리사, 사진작가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=134",
+    "topics": [
+      "김치버스 세계일주와 도전",
+      "여행과 음식문화"
+    ],
+    "career": [
+      "김치버스 대표",
+      "서울시 밤도깨비야시장 푸드트럭 심사위원"
+    ],
+    "books": [
+      "여행이 좋아서 청춘이 빛나서",
+      "400일간의 김치버스 세계일주"
+    ],
+    "category": "자기계발, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-83",
+    "name": "라영환",
+    "role": "한국사 강사",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=83",
+    "topics": [
+      "한국사에서 배우는 리더십",
+      "역사 유적과 여행"
+    ],
+    "career": [
+      "메가스터디교육 메가공무원 한국사 강사",
+      "메가스터디교육 메가공무원학원 한국사 강사"
+    ],
+    "books": [
+      "라영환 공무원 한국사 시리즈 Final 작두 모의고사",
+      "라영환 공무원 한국사 시리즈 널 위한 마지막! 심폐소생"
+    ],
+    "category": "인문학, 리더십",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-167",
+    "name": "손영복",
+    "role": "공간경영 전문가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=167",
+    "topics": [
+      "문서 정리와 업무 효율",
+      "시간과 목표 관리"
+    ],
+    "career": [
+      "스마트정리연구소 대표",
+      "한국표준협회 전문위원"
+    ],
+    "books": [],
+    "category": "자기계발, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-106",
+    "name": "임희성",
+    "role": "현대자동차 전국판매왕",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=106",
+    "topics": [
+      "자동차 영업 경험",
+      "목표 설정과 꾸준한 실행"
+    ],
+    "career": [
+      "전국판매왕 연속 10년 1위",
+      "현대자동차 최단기간 5,000대 판매거장 달성"
+    ],
+    "books": [
+      "땀으로 그린 꿈의 지도"
+    ],
+    "category": "비즈니스, 자기계발",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-189",
+    "name": "김주미",
+    "role": "소울뷰티디자인 대표",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=189",
+    "topics": [
+      "퍼스널 이미지와 자존감",
+      "직장인의 스타일링"
+    ],
+    "career": [
+      "감성이미지클리닉 소울뷰티디자인 대표",
+      "서경대학교 미용예술학과 외래교수"
+    ],
+    "books": [
+      "스타일은 태도다",
+      "외모는 자존감이다"
+    ],
+    "category": "자기계발, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-208",
+    "name": "오세득",
+    "role": "요리연구가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=208",
+    "topics": [
+      "외식 창업 사례",
+      "요리와 자기계발"
+    ],
+    "career": [
+      "(주)세러데이브런치 대표",
+      "백석문화대학교 외식산업학부 초빙교수"
+    ],
+    "books": [],
+    "category": "경영, 자기계발",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-238",
+    "name": "김진석",
+    "role": "사진작가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=238",
+    "topics": [
+      "사진을 통한 소통",
+      "여행 사진과 자기 탐색"
+    ],
+    "career": [
+      "스튜디오 라루스 대표",
+      "‘심산스쿨’ 사진 강사"
+    ],
+    "books": [
+      "고려인, 카레이츠",
+      "세상의 끝, 오로라"
+    ],
+    "category": "예술/문화, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-98",
+    "name": "박원갑",
+    "role": "국민은행 부동산 수석전문위원",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=98",
+    "topics": [
+      "부동산 자산 재구성",
+      "은퇴 대비 부동산 투자"
+    ],
+    "career": [
+      "국민은행 부동산 수석전문위원",
+      "국토교통부 주택정책 자문단위원"
+    ],
+    "books": [
+      "박원갑 박사의 부동산 심리수업",
+      "박원갑 박사의 부동산 트렌드수업"
+    ],
+    "category": "비즈니스",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-109",
+    "name": "이수정",
+    "role": "경기대학교 범죄심리학과 교수",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=109",
+    "topics": [
+      "범죄심리와 범죄 예방",
+      "데이트폭력의 이해"
+    ],
+    "career": [
+      "대법원 양형위원회 전문위원",
+      "대검찰청 성폭력대책위원회 위원"
+    ],
+    "books": [
+      "스토킹",
+      "최신 범죄 심리학"
+    ],
+    "category": "인문학, 법률",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-178",
+    "name": "임진모",
+    "role": "음악평론가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=178",
+    "topics": [
+      "K팝과 세대 간 소통",
+      "대중음악을 통해 보는 혁신"
+    ],
+    "career": [
+      "한국저작권위원회 위원",
+      "영상물 등급위원회 공연심의위원"
+    ],
+    "books": [
+      "오랜 시간 멋진 유행가 365",
+      "국가가 위기다"
+    ],
+    "category": "예술/문화, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-312",
+    "name": "이기용",
+    "role": "(주)브이에스엠그룹 대표이사",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=312",
+    "topics": [
+      "콘텐츠 마케팅 실무",
+      "소셜미디어 마케팅"
+    ],
+    "career": [
+      "㈜브이에스엠그룹 대표이사",
+      "청강문화산업대학교 외래교수"
+    ],
+    "books": [
+      "매출을 확실하게 올려주는 마케팅 바이블",
+      "누구나 쉽게 따라하는 블로그 마케팅"
+    ],
+    "category": "디지털 마케팅, 비즈니스",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-220",
+    "name": "신영철",
+    "role": "정신건강의학과 의사",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=220",
+    "topics": [
+      "리더의 정신건강",
+      "직장 스트레스와 마음 관리"
+    ],
+    "career": [
+      "현) 인천참사랑병원 진료원장",
+      "현)킬리안정서행동연구소 소장"
+    ],
+    "books": [
+      "어쩌다 도박",
+      "신영철 박사의 그냥 살자"
+    ],
+    "category": "건강, 리더십",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-309",
+    "name": "박준영",
+    "role": "변호사",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=309",
+    "topics": [
+      "변호 경험을 통해 본 정의와 희망"
+    ],
+    "career": [
+      "대한변호사협회 인권위원회 법률구조단",
+      "변호사박준영법률사무소 변호사"
+    ],
+    "books": [
+      "지연된 정의",
+      "우리들의 변호사"
+    ],
+    "category": "법률, 인문학",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-325",
+    "name": "최형배",
+    "role": "원더매직 대표 마술사",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=325",
+    "topics": [
+      "마술을 활용한 창의력 개발",
+      "마술로 보는 산업 변화"
+    ],
+    "career": [
+      "원더매직 마술사",
+      "비즈매직 마술사"
+    ],
+    "books": [
+      "우리 얘기 좀 하자"
+    ],
+    "category": "예술/문화, 자기계발",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-358",
+    "name": "임혁필",
+    "role": "개그맨, 샌드아트작가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=358",
+    "topics": [
+      "그림으로 살펴보는 고정관념",
+      "말과 표현의 힘"
+    ],
+    "career": [
+      "하트스튜디오 대표이사",
+      "서울호서예술전문학교 개그연예학부 교수"
+    ],
+    "books": [
+      "행복한 수업",
+      "임혁필의 서울역사기행"
+    ],
+    "category": "예술/문화, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-365",
+    "name": "홍석천",
+    "role": "탤런트, 영화배우",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=365",
+    "topics": [
+      "자기 이해와 자존감",
+      "삶과 창업 경험"
+    ],
+    "career": [
+      "한국예술종합전문학교 방송컨텐츠프로듀서학부 교수",
+      "한국예술종합전문학교 패션예술학부 교수"
+    ],
+    "books": [
+      "셋이서 수다떨고 앉아있네",
+      "찬란하게 47년"
+    ],
+    "category": "자기계발, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-371",
+    "name": "김현철",
+    "role": "방송인, 지휘자",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=371",
+    "topics": [
+      "클래식 음악 해설과 오케스트라 공연"
+    ],
+    "career": [
+      "(사)평택페스티발오케스트라 상임지휘자",
+      "김현철의 유쾌한 오케스트라 단장 및 지휘자 겸임"
+    ],
+    "books": [
+      "김현철의 고급진 클래식당"
+    ],
+    "category": "예술/문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-341",
+    "name": "황재근",
+    "role": "패션디자이너",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=341",
+    "topics": [
+      "패션 디자인과 개성",
+      "창작자의 자기관리"
+    ],
+    "career": [
+      "제23회 대한민국 문화연예대상 신인디자이너상",
+      "MBC 복면가왕 가면 디자인"
+    ],
+    "books": [
+      "황재근 가면북"
+    ],
+    "category": "예술/문화, 자기계발",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-413",
+    "name": "임영주",
+    "role": "임영주 부모교육연구소 대표",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=413",
+    "topics": [
+      "부모 역할의 변화",
+      "부모와 자녀 간 소통"
+    ],
+    "career": [
+      "신구대학교 유아교육과 겸임교수",
+      "임영주부모교육연구소 대표"
+    ],
+    "books": [
+      "고전에서 배우는 부모의 품격: 서양편",
+      "단단한 부모가 단단한 아이를 만듭니다"
+    ],
+    "category": "교육, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-429",
+    "name": "정동일",
+    "role": "연세대학교 교수",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=429",
+    "topics": [
+      "리더의 커뮤니케이션",
+      "미래 경영자의 리더십"
+    ],
+    "career": [
+      "연세대학교 상남경영원 부원장",
+      "연세대학교 경영대학 매니지먼트 전공 교수"
+    ],
+    "books": [
+      "사람을 남겨라"
+    ],
+    "category": "리더십, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-435",
+    "name": "김동준",
+    "role": "이노캐털리스트",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=435",
+    "topics": [
+      "혁신 기업의 일하는 방식",
+      "관찰을 통한 아이디어 발굴"
+    ],
+    "career": [
+      "이노캐털리스트",
+      "서강대 경영전문대학원 겸임교수"
+    ],
+    "books": [
+      "미래를 만드는 기업은 어떻게 일하는가",
+      "비저블 이펙트"
+    ],
+    "category": "경영, 조직문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-447",
+    "name": "장강명",
+    "role": "소설가",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=447",
+    "topics": [
+      "한국 사회를 새롭게 보는 시각",
+      "산업 현장의 사회적 갈등"
+    ],
+    "career": [
+      "요조 장강명 〈책, 이게 뭐라고〉 팟캐스트 진행",
+      "동아일보 정치부 기자, 산업부 기자, 사회부 기자"
+    ],
+    "books": [
+      "살면서 한번은 벽돌책",
+      "일하는 사람의 초상"
+    ],
+    "category": "인문학, 조직문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-455",
+    "name": "강현식",
+    "role": "누다심 마음연구소 대표",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=455",
+    "topics": [
+      "일상 심리학",
+      "부모와 자녀 간 대화"
+    ],
+    "career": [
+      "팟캐스트 ‘흥청망청 30대’ 출연",
+      "채널예스 인터뷰"
+    ],
+    "books": [
+      "세상에서 가장 쓸모 있는 심리학",
+      "대화에 서툰게 아니라 감정에 서툰겁니다"
+    ],
+    "category": "건강, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-498",
+    "name": "이용식",
+    "role": "개그맨",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=498",
+    "topics": [
+      "웃음과 활력",
+      "유머를 통한 소통"
+    ],
+    "career": [
+      "한림병원 홍보대사",
+      "광명시 홍보대사"
+    ],
+    "books": [],
+    "category": "건강, 예술/문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-550",
+    "name": "이동형",
+    "role": "전 경남창조경제혁신센터 센터장",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=550",
+    "topics": [
+      "싸이월드 성장 사례",
+      "창업 기회와 의사결정"
+    ],
+    "career": [
+      "경남창조경제혁신센터 센터장",
+      "피플스노우 이사장"
+    ],
+    "books": [
+      "이것이 사업이다",
+      "희망멘토 11인의 백수탈출기"
+    ],
+    "category": "경영, AI·IT",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
+  },
+  {
+    "id": "hooh-536",
+    "name": "박성준",
+    "role": "동국대학교 국제정보보호대학원 블록체인연구센터 센터장",
+    "photo": "",
+    "source": "https://www.hooh.kr/sub/teacher/view.asp?m_idx=536",
+    "topics": [
+      "블록체인과 디지털 경제",
+      "블록체인 산업의 경제적 의미"
+    ],
+    "career": [
+      "동국대학교 국제정보보호대학원 블록체인연구센터 센터장",
+      "동국대학교 산학협력단 연구초빙교수"
+    ],
+    "books": [
+      "글로벌 신뢰 인공지능",
+      "부의 대전환, 코인전쟁"
+    ],
+    "category": "AI·IT, 경영",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-05"
   }
 ];
