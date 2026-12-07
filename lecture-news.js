@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-08",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -355,6 +355,23 @@ window.LECTURE_NEWS = {
       "foundOn": "2026-12-06",
       "matchRole": "",
       "newSpeaker": true
+    },
+    {
+      "id": "moducon-20261212-kim-deok-jin",
+      "speaker": "김덕진",
+      "role": "IT커뮤니케이션연구소 소장·세종사이버대학교 AI교육센터 센터장",
+      "title": "AI도 연구하는 시대, 모두의 연구는 어디로 가는가",
+      "date": "2026-12-12",
+      "time": "10:20~10:50",
+      "place": "이화여자대학교 ECC 이삼봉홀",
+      "host": "모두의연구소",
+      "source": "https://moducon.modulabs.co.kr/session/2026/kim-deok-jin/",
+      "category": "AI·IT",
+      "status": "행사 공지",
+      "foundOn": "2026-12-08",
+      "speakerId": "pnf-2185",
+      "matchRole": "IT커뮤니케이터",
+      "newSpeaker": false
     }
   ]
 };
