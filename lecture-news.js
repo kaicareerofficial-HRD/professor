@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-11",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -372,6 +372,38 @@ window.LECTURE_NEWS = {
       "speakerId": "pnf-2185",
       "matchRole": "IT커뮤니케이터",
       "newSpeaker": false
+    },
+    {
+      "id": "knou-2150-park",
+      "speaker": "박조은",
+      "role": "오늘코드 대표",
+      "title": "AI를 활용한 학습자료 분석",
+      "date": "2026-12-21",
+      "time": "14:00~16:00",
+      "place": "온라인(Zoom)",
+      "host": "한국방송통신대학교 중앙도서관",
+      "source": "https://mas.knou.ac.kr/knou/561/subview.do%3Bjsessionid%3D24E3767F404E677E0E5A157F1EE72B01.545589fbf31b00261?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa25vdSUyRjUxJTJGODI0NzM1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-11",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "knou-2151-park",
+      "speaker": "박조은",
+      "role": "오늘코드 대표",
+      "title": "AI를 활용한 자료 관리와 연구·학습 자동화",
+      "date": "2026-12-22",
+      "time": "14:00~16:00",
+      "place": "온라인(Zoom)",
+      "host": "한국방송통신대학교 중앙도서관",
+      "source": "https://mas.knou.ac.kr/knou/561/subview.do%3Bjsessionid%3D24E3767F404E677E0E5A157F1EE72B01.545589fbf31b00261?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa25vdSUyRjUxJTJGODI0NzM1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-11",
+      "matchRole": "",
+      "newSpeaker": true
     }
   ]
 };
