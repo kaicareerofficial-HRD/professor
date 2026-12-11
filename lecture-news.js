@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-11",
+  "checkedOn": "2026-12-12",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -402,6 +402,39 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-11",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "snu-179135-lee",
+      "speaker": "이인아",
+      "role": "서울대학교 뇌인지과학과 교수",
+      "title": "AI는 알고, 인간은 기억한다: 뇌의 맥락적 학습과 인간 학습의 미래",
+      "date": "2026-12-11",
+      "time": "",
+      "place": "서울대학교 12동 401호·온라인(Zoom)",
+      "host": "학습과학연구소",
+      "source": "https://snu.ac.kr/snunow/events?bbsidx=179135&md=v",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-12",
+      "speakerId": "pnf-2173",
+      "matchRole": "뇌인지과학자",
+      "newSpeaker": false
+    },
+    {
+      "id": "snu-179135-kim",
+      "speaker": "김학수",
+      "role": "건국대학교 인공지능학과 교수",
+      "title": "대규모 언어모델의 지식 편집: 인공지능은 어떻게 기억을 수정하는가",
+      "date": "2026-12-11",
+      "time": "",
+      "place": "서울대학교 12동 401호·온라인(Zoom)",
+      "host": "학습과학연구소",
+      "source": "https://snu.ac.kr/snunow/events?bbsidx=179135&md=v",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-12",
       "matchRole": "",
       "newSpeaker": true
     }
