@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-16",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -435,6 +435,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-12",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "ewha-368543-maeng",
+      "speaker": "맹성현",
+      "role": "효성그룹 AI융합연구원장",
+      "title": "AI 시대 연구자의 역할",
+      "date": "2026-12-23",
+      "time": "15:00~16:00",
+      "place": "이화여자대학교 포스코관 B153호·온라인(Zoom)",
+      "host": "이화여자대학교 중앙도서관",
+      "source": "https://ewha.ac.kr/ewha/news/notice.do?articleNo=368543&mode=view",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-16",
       "matchRole": "",
       "newSpeaker": true
     }
