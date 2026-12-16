@@ -11347,5 +11347,166 @@ window.SPEAKERS = [
     "events": [],
     "reviews": [],
     "addedOn": "2026-12-05"
+  },
+  {
+    "id": "public-jeong-jaeyi",
+    "name": "정재이",
+    "role": "엑스퍼트컨설팅 소장",
+    "photo": "",
+    "source": "https://m.exc.co.kr/hrd/9-4?code=LECTR-wFGElvB&lecCode=LECTR-0LQ220240709164803XFYO",
+    "topics": [
+      "중간관리자 리더십",
+      "조직 핵심가치 내재화",
+      "창의적 문제 해결"
+    ],
+    "career": [
+      "삼성 CS 아카데미 경력",
+      "명지대학교 통합치료대학원 석사"
+    ],
+    "books": [],
+    "category": "리더십, 조직문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "public-heo-dagyeom",
+    "name": "허다겸",
+    "role": "EID컨설팅 전문강사",
+    "photo": "",
+    "source": "https://www.eid-cst.com/40/?bmode=view&idx=10276300",
+    "topics": [
+      "조직 커뮤니케이션",
+      "비즈니스 매너",
+      "고객 서비스 전략"
+    ],
+    "career": [
+      "드림유컨설팅 수석강사 경력",
+      "중앙대학교 글로벌인적자원개발대학원 석사"
+    ],
+    "books": [],
+    "category": "소통, 비즈니스",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "public-kim-seonha",
+    "name": "김선하",
+    "role": "공감소통연구소 공동대표",
+    "photo": "",
+    "source": "https://kshec.co.kr/ncs/legal_lecture.html?course_id=31",
+    "topics": [
+      "직장 내 성희롱 예방",
+      "성인지 감수성"
+    ],
+    "career": [
+      "한국양성평등교육진흥원 위촉 강사",
+      "한국코치협회 인증코치(KPC)",
+      "엑스퍼트컨설팅 파트너 강사 경력"
+    ],
+    "books": [],
+    "category": "조직문화, 소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "public-han-jumi",
+    "name": "한주미",
+    "role": "기업교육 강사",
+    "photo": "",
+    "source": "https://www.yes24.com/product/author/306278",
+    "topics": [
+      "자기경영과 주도적 태도",
+      "일의 의미",
+      "조직문화와 핵심가치",
+      "사내강사 양성"
+    ],
+    "career": [
+      "엑스퍼트컨설팅 강의",
+      "GS칼텍스·삼성전자서비스·세스코 사내 교육 경력"
+    ],
+    "books": [
+      "슬기로운 자기경영"
+    ],
+    "category": "자기계발, 조직문화",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "public-shani-asin",
+    "name": "샤니아신",
+    "role": "엑스퍼트컨설팅 소장",
+    "photo": "",
+    "source": "https://v.daum.net/v/Znt4mOB3W6",
+    "topics": [
+      "중간관리자 리더십과 코칭"
+    ],
+    "career": [
+      "2026년 엑스퍼트컨설팅 HR페어 연사로 소개"
+    ],
+    "books": [],
+    "category": "리더십",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "public-choi-hyeyun",
+    "name": "최혜윤",
+    "role": "아나운서·스피치 강사",
+    "photo": "",
+    "source": "https://www.aladin.co.kr/author/wauthor_overview.aspx?authorsearch=@7979529",
+    "topics": [
+      "스피치",
+      "스토리텔링"
+    ],
+    "career": [
+      "CJB 라디오 진행",
+      "SBS 라디오 기상캐스터 경력",
+      "KT&G 상상유니브 스피치 강의"
+    ],
+    "books": [
+      "스토리로 채우고 스피치로 승부하라"
+    ],
+    "category": "소통",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
+  },
+  {
+    "id": "hooh-145",
+    "name": "문경수",
+    "role": "과학탐험가·플레이랩스 대표",
+    "photo": "",
+    "source": "https://hooh.kr/sub/teacher/view.asp?m_idx=145",
+    "topics": [
+      "과학탐험과 도전",
+      "NASA 사례로 보는 실패 리허설",
+      "상상력과 진로 설계"
+    ],
+    "career": [
+      "국가유산청 자연유산위원회 전문위원",
+      "무인탐사연구소 고문",
+      "과학동아 기자 경력"
+    ],
+    "books": [
+      "가까운 우주, 먼 우주",
+      "창문을 열면, 우주",
+      "문경수의 제주과학탐험"
+    ],
+    "category": "동기부여, 인문학",
+    "year": "",
+    "events": [],
+    "reviews": [],
+    "addedOn": "2026-12-16"
   }
 ];
