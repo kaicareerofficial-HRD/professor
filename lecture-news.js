@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-16",
+  "checkedOn": "2026-12-17",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -451,6 +451,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-16",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "gwangyang-311680-lim",
+      "speaker": "임문영",
+      "role": "국회의원",
+      "title": "AI 시대, 전남광주의 미래",
+      "date": "2026-12-17",
+      "time": "",
+      "place": "하나은행 광산지점 4층 멀티플렉스홀",
+      "host": "전남광주통합특별시",
+      "source": "https://gwangyang.go.kr/board.es?act=view&bid=0001&list_no=311680&mid=a11001000000",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-17",
       "matchRole": "",
       "newSpeaker": true
     }
