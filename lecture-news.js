@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-17",
+  "checkedOn": "2026-12-18",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -467,6 +467,22 @@ window.LECTURE_NEWS = {
       "category": "AI·IT, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-17",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "cau-30410-song",
+      "speaker": "송해덕",
+      "role": "중앙대학교 사범대학 교육학과 교수",
+      "title": "AI·데이터 기반 HRD: 분석적 인재와 에이전트형 AI 시대, 인재개발의 방향",
+      "date": "2026-12-22",
+      "time": "12:00~13:00",
+      "place": "온라인(중앙대학교 디지털교육지원센터 유튜브)",
+      "host": "중앙대학교 교육혁신원 디지털교육지원센터",
+      "source": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?BBS_SEQ=30410&BOARD_SEQ=4&CONTENTS_NO=1&MENU_ID=100&SITE_NO=2",
+      "category": "AI·IT, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-18",
       "matchRole": "",
       "newSpeaker": true
     }
