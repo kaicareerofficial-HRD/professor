@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -485,6 +485,39 @@ window.LECTURE_NEWS = {
       "foundOn": "2026-12-18",
       "matchRole": "",
       "newSpeaker": true
+    },
+    {
+      "id": "lecturernews-215450-jo",
+      "speaker": "조선주",
+      "role": "행복한문화예술교육 대표·피아니스트",
+      "title": "크리스마스, 음악이 선물이 되는 순간",
+      "date": "2026-12-05",
+      "time": "",
+      "place": "성남 위례 밀리토피아호텔 웨딩센터 5층 아트홀",
+      "host": "한국암웨이 드림아크 그룹",
+      "source": "https://www.lecturernews.com/news/articleView.html?idxno=215450",
+      "category": "예술/문화, 인문학",
+      "status": "개최 확인",
+      "foundOn": "2026-12-19",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "gangdong-20261218-kim-daesik",
+      "speaker": "김대식",
+      "role": "KAIST 교수",
+      "title": "인공지능(AI)과 뇌과학의 시대",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "place": "배재고등학교 아펜젤러 기념예배당",
+      "host": "서울 강동구",
+      "source": "https://www.yna.co.kr/view/AKR20261214060800004",
+      "category": "AI·IT, 과학",
+      "status": "행사 공지",
+      "foundOn": "2026-12-19",
+      "speakerId": "pnf-1272",
+      "matchRole": "뇌과학자",
+      "newSpeaker": false
     }
   ]
 };
