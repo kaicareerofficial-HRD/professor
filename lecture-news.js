@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-19",
+  "checkedOn": "2026-12-20",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -445,9 +445,9 @@ window.LECTURE_NEWS = {
       "title": "AI 시대 연구자의 역할",
       "date": "2026-12-23",
       "time": "15:00~16:00",
-      "place": "이화여자대학교 포스코관 B153호·온라인(Zoom)",
+      "place": "이화여자대학교 중앙도서관 1층 해동 AI 스퀘어 세미나 라운지·온라인(Zoom)",
       "host": "이화여자대학교 중앙도서관",
-      "source": "https://ewha.ac.kr/ewha/news/notice.do?articleNo=368543&mode=view",
+      "source": "https://www.ewha.ac.kr/ewha/news/notice.do?article.offset=20&articleLimit=10&articleNo=368543&mode=view&no=234&srCategoryId1=24",
       "category": "AI·IT, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-16",
@@ -518,6 +518,22 @@ window.LECTURE_NEWS = {
       "speakerId": "pnf-1272",
       "matchRole": "뇌과학자",
       "newSpeaker": false
+    },
+    {
+      "id": "goyang-netzero-166-julian",
+      "speaker": "줄리안 퀸타르트",
+      "role": "방송인·EU 기후행동 친선대사",
+      "title": "줄리안 퀸타르트와 함께 하는 생활 속 탄소중립 토크콘서트",
+      "date": "2026-12-23",
+      "time": "15:00",
+      "place": "고양아람누리 새라새극장",
+      "host": "고양시 탄소중립지원센터",
+      "source": "https://netzero.goyang.re.kr/community/notice.php?admin_mode=read&make=&no=166&page=1&search=",
+      "category": "환경, 교육",
+      "status": "행사 공지",
+      "foundOn": "2026-12-20",
+      "matchRole": "",
+      "newSpeaker": true
     }
   ]
 };
