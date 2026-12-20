@@ -1,5 +1,5 @@
 window.LECTURE_NEWS = {
-  "checkedOn": "2026-12-20",
+  "checkedOn": "2026-12-21",
   "items": [
     {
       "id": "ddj-20261125-ai",
@@ -532,6 +532,22 @@ window.LECTURE_NEWS = {
       "category": "환경, 교육",
       "status": "행사 공지",
       "foundOn": "2026-12-20",
+      "matchRole": "",
+      "newSpeaker": true
+    },
+    {
+      "id": "nsm-489-baek",
+      "speaker": "백용",
+      "role": "한국건설기술연구원 지반연구본부 선임연구위원",
+      "title": "선 넘는 안전, 발 밑의 공포 싱크홀",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "place": "국립중앙과학관 창의나래관 2층 나래홀",
+      "host": "국립중앙과학관·한국기술사회",
+      "source": "https://rsvn.science.go.kr/nsm/evtrsvn/evtrsvnDetail?evtNo=489",
+      "category": "과학, 안전",
+      "status": "행사 공지",
+      "foundOn": "2026-12-21",
       "matchRole": "",
       "newSpeaker": true
     }
